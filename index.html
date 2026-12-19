@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>趣味人格测试合集</title>
+<meta name="claude:search" content="中文趣味人格测试合集，包含两个测试：你是哪种情绪动物、你是哪种搞钱人格。每个测试六道选择题，测完生成适合截图分享的结果卡片。仅供娱乐，类似小红书和朋友圈流行的趣味测试。">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f1ff;--card:#fff;--text:#2b2340;--sub:#7d7494;--accent:#7c3aed;--line:#e7defa;--soft:#f1eaff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#181326;--card:#241c38;--text:#f1ecff;--sub:#a99fc4;--accent:#a78bfa;--line:#3a2f57;--soft:#2f2547}}
+:root[data-theme="dark"]{--bg:#181326;--card:#241c38;--text:#f1ecff;--sub:#a99fc4;--accent:#a78bfa;--line:#3a2f57;--soft:#2f2547}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;display:flex;justify-content:center;min-height:100vh}
+main{width:100%;max-width:440px;padding:24px 18px 40px}
+h1{font-size:24px;margin:6px 0 4px;text-align:center}
+.sub{color:var(--sub);font-size:14px;text-align:center;margin:0 0 20px}
+.tile{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:14px;color:var(--text);font:inherit;cursor:pointer}
+.tile b{font-size:18px;display:block;margin:4px 0}
+.tile span{font-size:13px;color:var(--sub)}
+.tag{display:inline-block;font-size:12px;background:var(--soft);color:var(--accent);border-radius:99px;padding:2px 10px}
+.bar{height:6px;background:var(--line);border-radius:9px;margin:4px 0 20px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.q{font-size:19px;font-weight:700;line-height:1.5;margin:0 0 16px}
+.opt{display:block;width:100%;text-align:left;font:inherit;font-size:16px;color:var(--text);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px;cursor:pointer}
+.opt:active{border-color:var(--accent);background:var(--soft)}
+.pg{font-size:13px;color:var(--sub)}
+.rc{background:linear-gradient(160deg,var(--card),var(--soft));border:1px solid var(--line);border-radius:22px;padding:24px 20px;text-align:center}
+.rc .em{font-size:64px;line-height:1}
+.rc .nm{font-size:26px;font-weight:800;color:var(--accent);margin:8px 0 2px}
+.rc .tg{font-size:15px;color:var(--sub);margin-bottom:14px}
+.rc ul{list-style:none;padding:0;margin:0 0 14px;text-align:left}
+.rc li{font-size:15px;line-height:1.7;padding:8px 0;border-top:1px dashed var(--line)}
+.kw{font-size:14px;font-weight:700;color:var(--accent);margin:6px 0}
+.tp{font-size:14px;background:var(--soft);border-radius:12px;padding:10px 12px;text-align:left;line-height:1.6}
+.br{font-size:12px;color:var(--sub);margin-top:14px;min-height:14px}
+.act{text-align:center;margin-top:14px}
+.btn{font:inherit;font-weight:600;border-radius:99px;padding:11px 22px;font-size:15px;margin:6px 4px 0;cursor:pointer;border:1.5px solid var(--accent);background:transparent;color:var(--accent)}
+.btn.p{background:var(--accent);color:#fff}
+.tip{font-size:12px;color:var(--sub);text-align:center;margin-top:10px}
+.toast{font-size:13px;color:var(--sub);text-align:center;height:18px;margin-top:8px}
+.hide{display:none}
+.art{margin-bottom:12px}.cap{font-size:13px;color:var(--sub);margin-top:10px;line-height:1.6}.ban{margin-bottom:16px}.steps{display:flex;gap:8px;margin:6px 0 10px}.steps div{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center;font-size:12px;color:var(--sub)}.steps b{display:block;font-size:22px;margin-bottom:2px}
+</style>
+</head>
+<body>
+<main>
+<!-- 品牌/水印文字：在下方 BRAND 修改成你自己的账号名，留空则结果卡不显示任何署名 -->
+<div id="home">
+<h1>🔮 趣味人格测试</h1>
+<svg class="ban" viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:18px;display:block"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#ec6fb0"/></linearGradient></defs><rect width="300" height="120" fill="url(#bg)"/><circle cx="20" cy="110" r="46" fill="#fff" opacity=".16"/><circle cx="285" cy="15" r="40" fill="#fff" opacity=".16"/><text x="150" y="52" font-size="26" font-weight="800" fill="#fff" text-anchor="middle">测一测，谁在说你？</text><text x="150" y="92" font-size="26" text-anchor="middle">🦥 🐕 🐱 🦉 💡 📈 🍃 🧱</text></svg>
+<p class="sub">6 道题，30 秒，看看谁在说你</p>
+<button class="tile" data-t="0"><span class="tag">大众热门</span><b>你是哪种情绪动物？</b><span>树懒、柴犬、猫、猫头鹰，你是哪一只</span></button>
+<button class="tile" data-t="1"><span class="tag">副业圈层</span><b>你是哪种搞钱人格？</b><span>稳扎稳打、灵感爆发、流量嗅觉、佛系松弛</span></button>
+<div class="steps"><div><b>👆</b>选一个测试</div><div><b>📝</b>答 6 道题</div><div><b>📸</b>截图结果卡</div></div>
+<p class="tip">测试仅供娱乐，不构成任何心理评估</p>
+</div>
+
+<div id="quiz" class="hide">
+<div class="pg" id="pg"></div>
+<div class="bar"><i id="bar"></i></div>
+<p class="q" id="q"></p>
+<div id="opts"></div>
+</div>
+
+<div id="res" class="hide">
+<div class="rc" id="rc">
+<div class="art" id="art"></div><div class="em hide" id="em"></div>
+<div class="nm" id="nm"></div>
+<div class="tg" id="tg"></div>
+<ul id="ls"></ul>
+<div class="kw" id="kw"></div>
+<div class="tp" id="tp"></div><div class="cap" id="cap"></div>
+<div class="br" id="br"></div>
+</div>
+<div class="act">
+<button class="btn p" id="shr">复制链接发给朋友</button>
+<button class="btn" id="re">重测一次</button>
+<button class="btn" id="hm">换一个测试</button>
+</div>
+<p class="tip">长按或截图结果卡片即可分享</p>
+<div class="toast" id="ts"></div>
+</div>
+</main>
+<script>
+var BRAND="@你的账号名 · 趣味测试";
+var TESTS=[
+{name:"你是哪种情绪动物？",
+ qs:[
+ ["周末的约突然被取消，你的第一反应是？",["太好了，在家躺着","立刻找别的局","有点失落，但不会说","正好做点一直想做的事"]],
+ ["群里突然 @ 了你，你会？",["看到了，晚点再回","秒回，还配表情包","回一个“好”字","想好措辞再发出去"]],
+ ["压力很大的时候，你最需要？",["好好睡一觉","找人狠狠吐槽","一个人待一会儿","把事情列成清单"]],
+ ["晚上十一点的你通常在？",["已经睡着了","刷视频、跟人聊天","听歌发呆","突然清醒，开始复盘人生"]],
+ ["被人真心夸奖时，你会？",["笑笑说还好啦","开心地夸回去","嘴上说没有，心里记很久","怀疑对方只是客气"]],
+ ["你理想中的假期是？",["在床上度假","一群人说走就走","小众咖啡馆独处","每天行程排得明明白白"]]],
+ types:[
+ {n:"树懒型",e:"🦥",t:"慢热但很稳的治愈系",l:["你不是懒，是把电量留给真正重要的人和事。","别人催你的时候你表面淡定，心里其实已经默默盘算好了。","你不太习惯麻烦别人，也不太会主动开口求助。","熟了以后，你是朋友里最让人安心的那个。"],k:"慢热 · 安心感 · 电量管理",p:"给自己一整天什么都不做的许可，这不是浪费。"},
+ {n:"柴犬型",e:"🐕",t:"把快乐传染给全世界的小太阳",l:["你的情绪写在脸上，开心和低落都藏不住。","你经常是群里第一个接话、第一个提议约饭的人。","热闹散去之后，你偶尔会突然觉得有点空。","你对在意的人特别真诚，也希望得到同样的回应。"],k:"热情 · 真诚 · 社交电池",p:"热闹之外，也留一个晚上给自己充电。"},
+ {n:"猫咪型",e:"🐱",t:"独立又细腻的傲娇派",l:["你很需要自己的空间，但并不是不需要人。","你记得很多别人早就忘了的小细节。","你不太会说软话，却会用行动表达在乎。","被误解的时候你不爱解释，只是默默拉开距离。"],k:"独立 · 细腻 · 嘴硬心软",p:"偶尔把心里话直接说出来，会比你想的更被接住。"},
+ {n:"猫头鹰型",e:"🦉",t:"深夜才最清醒的思考者",l:["你脑子里总有个小剧场，在复盘今天、预演明天。","你做事靠谱，但对自己的要求常常比对别人高。","你很难完全放空，连休息时脑子都在转。","一旦认定一件事，你会比任何人都坚持。"],k:"清醒 · 完美主义 · 深夜灵感",p:"今晚就当这一页翻过去，明天再想。"}]},
+{name:"你是哪种搞钱人格？",
+ qs:[
+ ["想到一个副业点子，你会？",["先查资料、算成本","当晚就开干","先看同行做得怎么样","先收藏，以后再说"]],
+ ["你的收藏夹里最多的是？",["教程和攻略","灵感和素材","爆款案例","美食和风景"]],
+ ["赚到第一笔小钱，你的反应是？",["先存起来","马上投入下一个项目","研究它为什么卖得动","请自己吃顿好的"]],
+ ["作品发出去没人看，你会？",["复盘，找原因","立刻做新的","换选题蹭热点","算了，开心就好"]],
+ ["做副业你最怕什么？",["亏钱","无聊","错过风口","太累"]],
+ ["你的做事节奏更像？",["每天固定做一点点","爆发式冲刺","盯着数据随时调整","想起来就做一下"]]],
+ types:[
+ {n:"稳扎稳打型",e:"🧱",t:"先算清楚再出发的靠谱派",l:["你做决定前会反复确认，所以很少踩大坑。","你不太相信一夜暴富，更相信每天进步一点点。","你对钱很有边界感，也容易因为太谨慎错过机会。","一旦启动，你往往是同一批人里坚持最久的。"],k:"谨慎 · 长期主义 · 爱复盘",p:"给自己定一个“先做 7 天再评估”的小期限，别等准备到 100 分。"},
+ {n:"灵感爆发型",e:"💡",t:"想到就做的行动派",l:["你脑子里点子很多，常常凌晨还在记笔记。","你的热情来得快，也容易被新点子分走。","你最强的时候，是一件事刚开始的那两周。","你不缺创意，缺的是把一件事做满 30 天。"],k:"创意 · 冲劲 · 三分钟热度",p:"挑一个点子做满 30 天，其他的先放进“以后再做”清单。"},
+ {n:"流量嗅觉型",e:"📈",t:"总能嗅到热点的观察家",l:["你刷手机不是在消遣，是在研究别人为什么火。","你对选题、标题和封面特别敏感。","你有时看得太多、做得太少，容易陷入对比。","一旦找到自己的赛道，你的成长会非常快。"],k:"敏锐 · 数据感 · 爱拆解",p:"每看三个爆款，就自己动手做一个。"},
+ {n:"佛系松弛型",e:"🍃",t:"把生活放在第一位的松弛派",l:["你想赚钱，但不想把生活过成打卡。","你很会享受当下，也不太爱和别人比较。","你需要的是轻量、不费力、能长期放着的小项目。","你的松弛感，其实是很稀缺的竞争力。"],k:"松弛 · 轻量 · 生活优先",p:"选一件每天 15 分钟能做完的小事，持续比拼命更适合你。"}]}
+];
+var COL=[[["#a8e6cf","#6fb98f"],["#ffd59e","#f39c4a"],["#c7b8ff","#8e6df0"],["#7f8cff","#3a2f8f"]],[["#ffc9a8","#e8734a"],["#fff3a3","#f5b800"],["#a8dcff","#3b8de0"],["#c9f0c0","#5fb36a"]]];
+function art(e,c){return '<svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:16px;display:block"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+c[0]+'"/><stop offset="1" stop-color="'+c[1]+'"/></linearGradient></defs><rect width="300" height="160" fill="url(#g)"/><circle cx="40" cy="130" r="50" fill="#fff" opacity=".18"/><circle cx="270" cy="30" r="42" fill="#fff" opacity=".18"/><circle cx="150" cy="80" r="58" fill="#fff" opacity=".3"/><text x="150" y="100" font-size="72" text-anchor="middle">'+e+'</text><text x="40" y="40" font-size="18" fill="#fff" opacity=".9">✦</text><text x="250" y="140" font-size="14" fill="#fff" opacity=".9">✦</text><text x="235" y="95" font-size="12" fill="#fff" opacity=".8">✦</text></svg>'}
+function $(i){return document.getElementById(i)}
+var cur=0,idx=0,ans=[];
+function show(id){["home","quiz","res"].forEach(function(x){$(x).classList.toggle("hide",x!==id)});window.scrollTo(0,0)}
+function start(t){cur=t;idx=0;ans=[];show("quiz");ask()}
+function ask(){
+  var q=TESTS[cur].qs[idx];
+  $("pg").textContent="第 "+(idx+1)+" / "+TESTS[cur].qs.length+" 题";
+  $("bar").style.width=(idx/TESTS[cur].qs.length*100)+"%";
+  $("q").textContent=q[0];
+  $("opts").innerHTML="";
+  q[1].forEach(function(o,i){
+    var b=document.createElement("button");b.className="opt";b.textContent=o;
+    b.onclick=function(){ans.push(i);idx++;if(idx<TESTS[cur].qs.length)ask();else finish()};
+    $("opts").appendChild(b);
+  });
+}
+function finish(){
+  var s=[0,0,0,0];ans.forEach(function(a){s[a]++});
+  var m=Math.max.apply(null,s),best=-1;
+  for(var i=ans.length-1;i>=0;i--){if(s[ans[i]]===m){best=ans[i];break}}
+  var r=TESTS[cur].types[best];
+  $("em").textContent=r.e;$("art").innerHTML=art(r.e,COL[cur][best]);$("cap").textContent="我是“"+r.n+"”，"+r.t+"。你是哪一种？";$("nm").textContent=r.n;$("tg").textContent="“"+r.t+"”";
+  $("ls").innerHTML=r.l.map(function(x){return"<li>"+x+"</li>"}).join("");
+  $("kw").textContent=r.k;$("tp").textContent="小建议："+r.p;
+  $("br").textContent=BRAND;
+  show("res");
+}
+document.querySelectorAll(".tile").forEach(function(b){b.onclick=function(){start(+b.getAttribute("data-t"))}});
+$("re").onclick=function(){start(cur)};
+$("hm").onclick=function(){show("home")};
+$("shr").onclick=function(){
+  var u=location.href;
+  function t(m){$("ts").textContent=m;setTimeout(function(){$("ts").textContent=""},2200)}
+  try{
+    if(navigator.share){navigator.share({title:"趣味人格测试",text:"来测测你是哪一种",url:u});return}
+    navigator.clipboard.writeText(u).then(function(){t("链接已复制，发给朋友吧")},function(){t("请复制地址栏里的链接")});
+  }catch(e){t("请复制地址栏里的链接")}
+};
+</script>
+</body>
+</html>
