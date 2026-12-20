@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>趣味人格测试合集</title>
-<meta name="claude:search" content="中文趣味人格测试合集，包含三个测试：你是哪种情绪动物、你是哪种搞钱人格、小朋友版你是哪种小小冒险家（适合6到12岁，可家长陪测）。每个测试六道选择题，测完生成适合截图分享的结果卡片。仅供娱乐，类似小红书和朋友圈流行的趣味测试。">
+<meta name="claude:search" content="中文趣味人格测试合集，包含三个测试：你是哪种情绪动物、你是哪种搞钱人格、小朋友版你是哪种小小冒险家（适合6到12岁，可家长陪测）。每个测试六道选择题，先抽开场签，测完生成带稀有度、分数条和幸运色的结果卡片，适合截图分享。仅供娱乐，类似小红书和朋友圈流行的趣味测试。">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{--bg:#f6f1ff;--card:#fff;--text:#2b2340;--sub:#7d7494;--accent:#7c3aed;--line:#e7defa;--soft:#f1eaff;
@@ -39,7 +39,7 @@ h1{font-size:24px;margin:6px 0 4px;text-align:center}
 .btn.p{background:var(--accent);color:#fff}
 .tip{font-size:12px;color:var(--sub);text-align:center;margin-top:10px}
 .toast{font-size:13px;color:var(--sub);text-align:center;height:18px;margin-top:8px}
-.hide{display:none}
+.hide{display:none}.qt{font-style:italic;text-align:center;margin:14px 0 4px;font-size:15px;line-height:1.6;color:var(--accent)}.qt small{display:block;font-style:normal;font-size:12px;color:var(--sub);margin-top:4px}@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}@keyframes pls{50%{transform:scale(1.025)}}.pop{animation:pop .35s both}.opt{transition:transform .15s}.opt.sel{background:var(--accent);color:#fff;border-color:var(--accent);transform:scale(1.03)}.tile.hero{background:linear-gradient(135deg,#2a1a5e,#8a2fa5);color:#fff;border:none;box-shadow:0 8px 24px rgba(138,47,165,.4);animation:pls 2.4s infinite;padding:22px 18px}.tile.hero b{font-size:23px}.tile.hero span{color:#f3e8ff}.tile.hero .tag{background:rgba(255,255,255,.2);color:#fff}.cta{display:block;margin-top:12px;font-size:16px;font-weight:700;color:#ffe9a8!important}details summary::-webkit-details-marker{display:none}details summary{list-style:none;cursor:pointer;text-align:center;color:var(--sub);font-size:14px;margin:6px 0 14px}.exr{text-align:left;font-size:14px;line-height:1.6;background:var(--soft);border-radius:12px;padding:10px 12px;margin:8px 0}.exr b{display:block;color:var(--accent);margin-bottom:2px}.dcs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.dc{height:88px;font-size:34px;border-radius:16px;border:1.5px solid #c9a7ff;background:radial-gradient(circle at 50% 30%,#4b2a96,#14102e);box-shadow:0 0 14px rgba(167,139,250,.45);cursor:pointer;transition:transform .5s}.dc.fl{transform:rotateY(360deg) scale(1.06);background:var(--accent)}.dsg{text-align:center;font-size:17px;font-weight:700;color:var(--accent);min-height:48px;padding:0 8px}.rar{display:inline-block;font-size:14px;background:var(--soft);border-radius:99px;padding:4px 14px;margin-bottom:10px}.rar b{color:var(--accent)}.brw{display:flex;align-items:center;gap:8px;font-size:13px;margin:6px 0}.brw span{width:96px;text-align:left}.brw i{flex:1;height:8px;background:var(--line);border-radius:9px;overflow:hidden}.brw u{display:block;height:100%;background:var(--accent)}.brw em{width:38px;font-style:normal;color:var(--sub)}.lk{font-size:14px;margin:10px 0}.sw{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:-2px}
 .art{margin-bottom:12px}.cap{font-size:13px;color:var(--sub);margin-top:10px;line-height:1.6}.ban{margin-bottom:16px}.steps{display:flex;gap:8px;margin:6px 0 10px}.steps div{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center;font-size:12px;color:var(--sub)}.steps b{display:block;font-size:22px;margin-bottom:2px}
 </style>
 </head>
@@ -48,14 +48,17 @@ h1{font-size:24px;margin:6px 0 4px;text-align:center}
 <!-- 品牌/水印文字：在下方 BRAND 修改成你自己的账号名，留空则结果卡不显示任何署名 -->
 <div id="home">
 <h1>🔮 趣味人格测试</h1>
-<svg class="ban" viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:18px;display:block"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#ec6fb0"/></linearGradient></defs><rect width="300" height="120" fill="url(#bg)"/><circle cx="20" cy="110" r="46" fill="#fff" opacity=".16"/><circle cx="285" cy="15" r="40" fill="#fff" opacity=".16"/><text x="150" y="52" font-size="26" font-weight="800" fill="#fff" text-anchor="middle">测一测，谁在说你？</text><text x="150" y="92" font-size="26" text-anchor="middle">🦥 🐕 🐱 🦉 💡 📈 🍃 🧱</text></svg>
-<p class="sub">6 道题，30 秒，看看谁在说你</p>
+<svg class="ban" viewBox="0 0 300 150" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:20px;display:block;box-shadow:0 10px 30px rgba(60,20,110,.35)"><defs><linearGradient id="b1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f0b2e"/><stop offset=".55" stop-color="#2a1260"/><stop offset="1" stop-color="#5a1f7e"/></linearGradient><radialGradient id="b2"><stop offset="0" stop-color="#ff7ad9" stop-opacity=".55"/><stop offset="1" stop-color="#ff7ad9" stop-opacity="0"/></radialGradient><radialGradient id="b3"><stop offset="0" stop-color="#5ee7ff" stop-opacity=".45"/><stop offset="1" stop-color="#5ee7ff" stop-opacity="0"/></radialGradient><linearGradient id="b4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe9a8"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#ffc2f0"/></linearGradient></defs><rect width="300" height="150" fill="url(#b1)"/><circle cx="40" cy="132" r="72" fill="url(#b2)"/><circle cx="272" cy="18" r="66" fill="url(#b3)"/><g fill="#fff"><circle cx="22" cy="24" r="0.9" opacity="0.9"/><circle cx="60" cy="12" r="0.7" opacity="0.7"/><circle cx="96" cy="34" r="0.8" opacity="0.5"/><circle cx="128" cy="10" r="0.9" opacity="0.9"/><circle cx="176" cy="16" r="0.7" opacity="0.6"/><circle cx="214" cy="30" r="0.9" opacity="0.8"/><circle cx="248" cy="12" r="0.8" opacity="0.9"/><circle cx="278" cy="44" r="0.7" opacity="0.6"/><circle cx="16" cy="70" r="0.8" opacity="0.7"/><circle cx="284" cy="86" r="0.9" opacity="0.8"/><circle cx="40" cy="96" r="0.6" opacity="0.5"/><circle cx="262" cy="134" r="0.7" opacity="0.6"/><circle cx="150" cy="140" r="0.8" opacity="0.7"/><circle cx="88" cy="142" r="0.6" opacity="0.5"/><circle cx="204" cy="142" r="0.7" opacity="0.6"/></g><ellipse cx="150" cy="66" rx="122" ry="24" fill="none" stroke="#ffe9a8" stroke-opacity=".3" transform="rotate(-8 150 66)"/><circle cx="31" cy="87" r="3.2" fill="#ffe9a8"/><circle cx="268" cy="45" r="2.4" fill="#8be9ff"/><text x="150" y="60" text-anchor="middle" font-size="26" font-weight="800" fill="url(#b4)" letter-spacing="2">测一测，谁在说你？</text><text x="150" y="79" text-anchor="middle" font-size="8.5" fill="#d9c8ff" letter-spacing="3">30 秒 · 4 个测试 · 看见另一个自己</text><text x="30" y="30" font-size="13" fill="#ffe9a8">✦</text><text x="262" y="112" font-size="11" fill="#ffe9a8">✦</text><text x="150" y="22" font-size="9" fill="#ffe9a8" text-anchor="middle">✦</text><rect x="40" y="100" width="220" height="30" rx="15" fill="#fff" fill-opacity=".08" stroke="#ffe9a8" stroke-opacity=".35"/><g><ellipse cx="62" cy="117" rx="9.6" ry="8.6" fill="#fff6e8"/><path d="M62 109q-1-4 -4-4 q1 3.5 4 4 q1-3.5 4-4 q-3 0 -4 4z" fill="#8fe3a2"/><circle cx="58.8" cy="116.5" r="1.25" fill="#3b2a4a"/><circle cx="65.2" cy="116.5" r="1.25" fill="#3b2a4a"/><ellipse cx="56.4" cy="119.4" rx="1.9" ry="1.1" fill="#ff8fab" opacity=".75"/><ellipse cx="67.6" cy="119.4" rx="1.9" ry="1.1" fill="#ff8fab" opacity=".75"/><path d="M60.8 119.4q1.2 1.3 2.4 0" fill="none" stroke="#3b2a4a" stroke-width=".7" stroke-linecap="round"/><circle cx="87" cy="117" r="9" fill="#ffd95e"/><path d="M85 108q2-4 4 0" fill="none" stroke="#ffd95e" stroke-width="1.4" stroke-linecap="round"/><circle cx="83.8" cy="116.5" r="1.25" fill="#3b2a4a"/><circle cx="90.2" cy="116.5" r="1.25" fill="#3b2a4a"/><ellipse cx="81.4" cy="119.4" rx="1.9" ry="1.1" fill="#ff8fab" opacity=".75"/><ellipse cx="92.6" cy="119.4" rx="1.9" ry="1.1" fill="#ff8fab" opacity=".75"/><polygon points="85.3,118.4 88.7,118.4 87,120.4" fill="#ff9a3c"/><polygon points="104,113 108,107 110,111" fill="#ff9fb8"/><polygon points="120,113 116,107 114,111" fill="#ff9fb8"/><circle cx="112" cy="117" r="9" fill="#ffb3c6"/><circle cx="108.4" cy="115.5" r="1.25" fill="#3b2a4a"/><circle cx="115.6" cy="115.5" r="1.25" fill="#3b2a4a"/><ellipse cx="112" cy="119.6" rx="3.3" ry="2.3" fill="#ff8fab"/><circle cx="110.8" cy="119.6" r=".5" fill="#3b2a4a"/><circle cx="113.2" cy="119.6" r=".5" fill="#3b2a4a"/><circle cx="130.4" cy="110" r="3.2" fill="#b97d52"/><circle cx="143.6" cy="110" r="3.2" fill="#b97d52"/><circle cx="137" cy="117" r="9" fill="#c8936a"/><ellipse cx="137" cy="120" rx="4" ry="3" fill="#f3d9bf"/><circle cx="133.6" cy="115.3" r="1.25" fill="#3b2a4a"/><circle cx="140.4" cy="115.3" r="1.25" fill="#3b2a4a"/><ellipse cx="137" cy="118.6" rx="1.3" ry=".9" fill="#3b2a4a"/><circle cx="162" cy="118" r="9" fill="#8fe3a2"/><circle cx="157.6" cy="110.2" r="3.3" fill="#8fe3a2"/><circle cx="166.4" cy="110.2" r="3.3" fill="#8fe3a2"/><circle cx="157.6" cy="110.2" r="1.9" fill="#fff"/><circle cx="166.4" cy="110.2" r="1.9" fill="#fff"/><circle cx="157.6" cy="110.4" r="1" fill="#3b2a4a"/><circle cx="166.4" cy="110.4" r="1" fill="#3b2a4a"/><ellipse cx="156.4" cy="120.4" rx="1.9" ry="1.1" fill="#ff8fab" opacity=".75"/><ellipse cx="167.6" cy="120.4" rx="1.9" ry="1.1" fill="#ff8fab" opacity=".75"/><path d="M159 120q3 2.6 6 0" fill="none" stroke="#3b2a4a" stroke-width=".8" stroke-linecap="round"/><polygon points="178.4,115 179.6,106.5 185,110" fill="#ffb866"/><polygon points="195.6,115 194.4,106.5 189,110" fill="#ffb866"/><circle cx="187" cy="117" r="9" fill="#ffc47a"/><circle cx="183.7" cy="116.5" r="1.25" fill="#3b2a4a"/><circle cx="190.3" cy="116.5" r="1.25" fill="#3b2a4a"/><ellipse cx="181.4" cy="119.4" rx="1.9" ry="1.1" fill="#ff8fab" opacity=".75"/><ellipse cx="192.6" cy="119.4" rx="1.9" ry="1.1" fill="#ff8fab" opacity=".75"/><path d="M185.8 119.4q1.2 1.3 2.4 0" fill="none" stroke="#3b2a4a" stroke-width=".7" stroke-linecap="round"/><path d="M177.4 118l3 .6M177.4 120.2l3-.4M196.6 118l-3 .6M196.6 120.2l-3-.4" stroke="#3b2a4a" stroke-width=".5" opacity=".6"/><ellipse cx="208.6" cy="107.5" rx="2.2" ry="5" fill="#fff"/><ellipse cx="215.4" cy="107.5" rx="2.2" ry="5" fill="#fff"/><ellipse cx="208.6" cy="107.5" rx="1.1" ry="3.4" fill="#ffc2d4"/><ellipse cx="215.4" cy="107.5" rx="1.1" ry="3.4" fill="#ffc2d4"/><circle cx="212" cy="117" r="9" fill="#fff"/><circle cx="208.8" cy="116.5" r="1.25" fill="#3b2a4a"/><circle cx="215.2" cy="116.5" r="1.25" fill="#3b2a4a"/><ellipse cx="206.4" cy="119.4" rx="1.9" ry="1.1" fill="#ff8fab" opacity=".75"/><ellipse cx="217.6" cy="119.4" rx="1.9" ry="1.1" fill="#ff8fab" opacity=".75"/><path d="M210.9 119.2l1.1 1.1 1.1-1.1" fill="none" stroke="#3b2a4a" stroke-width=".7" stroke-linecap="round"/><ellipse cx="237" cy="117" rx="9" ry="9.4" fill="#5a5f94"/><ellipse cx="237" cy="119.4" rx="6" ry="6.4" fill="#fff"/><circle cx="234" cy="114.6" r="1.9" fill="#fff"/><circle cx="240" cy="114.6" r="1.9" fill="#fff"/><circle cx="234" cy="114.7" r="1" fill="#3b2a4a"/><circle cx="240" cy="114.7" r="1" fill="#3b2a4a"/><polygon points="235.2,117.4 238.8,117.4 237,119.4" fill="#ffa53c"/><ellipse cx="231.4" cy="118" rx="1.6" ry="1" fill="#ff8fab" opacity=".7"/><ellipse cx="242.6" cy="118" rx="1.6" ry="1" fill="#ff8fab" opacity=".7"/></g><rect x="4" y="4" width="292" height="142" rx="17" fill="none" stroke="#ffe9a8" stroke-opacity=".35"/></svg>
+<p class="sub">30 秒一个测试，看看谁在说你</p>
 <button class="tile" data-t="0"><span class="tag">大众热门</span><b>你是哪种情绪动物？</b><span>树懒、柴犬、猫、猫头鹰，你是哪一只</span></button>
 <button class="tile" data-t="1"><span class="tag">副业圈层</span><b>你是哪种搞钱人格？</b><span>稳扎稳打、灵感爆发、流量嗅觉、佛系松弛</span></button>
 <button class="tile" data-t="2"><span class="tag">小朋友专属 · 6-12 岁</span><b>你是哪种小小冒险家？</b><span>小老虎、小狐狸、小兔子、小熊猫，快来看看你是哪一只</span></button>
-<div class="steps"><div><b>👆</b>选一个测试</div><div><b>📝</b>答 6 道题</div><div><b>📸</b>截图结果卡</div></div>
+<button class="tile" data-t="3"><span class="tag">🔥 最近很火 · 自嘲向</span><b>你是哪种当代摆烂人格？</b><span>8 道题，测测你的班味和摆烂指数</span></button>
+<div class="steps"><div><b>👆</b>选一个测试</div><div><b>📝</b>答几道题</div><div><b>📸</b>截图结果卡</div></div>
 <p class="tip">测试仅供娱乐，不构成任何心理评估</p>
 </div>
+
+<div id="draw" class="hide"><h1>🔮 抽一个开场好运</h1><p class="sub">9 个里随便点一个，翻出今天的好运签</p><div class="dcs"><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button></div><div class="dsg" id="dsg"></div><div class="act"><button class="btn p hide" id="dgo">开始测试</button></div></div>
 
 <div id="quiz" class="hide">
 <div class="pg" id="pg"></div>
@@ -67,10 +70,11 @@ h1{font-size:24px;margin:6px 0 4px;text-align:center}
 <div id="res" class="hide">
 <div class="rc" id="rc">
 <div class="art" id="art"></div><div class="em hide" id="em"></div>
+<div class="rar" id="rar"></div>
 <div class="nm" id="nm"></div>
 <div class="tg" id="tg"></div>
 <ul id="ls"></ul>
-<div class="kw" id="kw"></div>
+<div class="kw" id="kw"></div><div id="bars"></div><div class="lk" id="lk"></div><div id="ex"></div>
 <div class="tp" id="tp"></div><div class="cap" id="cap"></div>
 <div class="br" id="br"></div>
 </div>
@@ -124,23 +128,45 @@ var TESTS=[
  {n:"勇敢小老虎",e:"🐯",t:"遇事不怕、第一个冲上去的小勇士",l:["你做事很有精神，遇到新事情总想先试一试。","同学需要帮忙的时候，你常常第一个站出来。","你不怕出错，摔倒了就拍拍衣服再来。","你要是慢一点想一想，会变得更厉害。"],k:"勇敢 · 积极 · 爱运动",p:"做事前先深呼吸，想一想再出发，小老虎会变成大英雄。"},
  {n:"好奇小狐狸",e:"🦊",t:"总爱问“为什么”的小聪明",l:["你喜欢观察，经常发现别人没注意到的小秘密。","你的脑袋里有好多问题，也爱自己找答案。","你喜欢动脑筋，玩谜语和拼图特别厉害。","把你的发现讲给别人听，大家会更喜欢你。"],k:"好奇 · 聪明 · 爱思考",p:"每天记下一个新发现，做自己的小小科学家。"},
  {n:"暖心小兔子",e:"🐰",t:"最会照顾朋友的小天使",l:["你很会关心别人，朋友不开心时你会陪着他。","你说话轻轻的，大家都喜欢和你一起玩。","你有时候怕麻烦别人，不太好意思开口。","有想法的时候，勇敢说出来，大家会愿意听。"],k:"温柔 · 友善 · 好朋友多",p:"想要什么、不喜欢什么，都可以大方告诉老师和爸爸妈妈。"},
- {n:"创意小熊猫",e:"🐼",t:"点子满满的小艺术家",l:["你的想象力特别丰富，总能想出好玩的点子。","你喜欢画画、做手工，也爱讲自己编的故事。","你认真做事的时候，什么都打扰不了你。","把作品拿给大家看，你会收获好多掌声。"],k:"想象力 · 爱创作 · 专注",p:"每周完成一件小作品，送给爱你的人。"}]}
+ {n:"创意小熊猫",e:"🐼",t:"点子满满的小艺术家",l:["你的想象力特别丰富，总能想出好玩的点子。","你喜欢画画、做手工，也爱讲自己编的故事。","你认真做事的时候，什么都打扰不了你。","把作品拿给大家看，你会收获好多掌声。"],k:"想象力 · 爱创作 · 专注",p:"每周完成一件小作品，送给爱你的人。"}]},
+{name:"你是哪种当代摆烂人格？",
+ qs:[
+ ["闹钟响了第 5 次，你会？",["把手机扣过去，当没响过","骂骂咧咧起床，其实早就醒了","起来了，但灵魂还在被窝里","再睡五分钟，今天也是好日子"]],
+ ["领导发来一句“晚上有空吗”？",["假装没看见","回“有空”，然后叹三声气","回“好的”，心里已经精神离职","回“有空！”然后问有没有饭吃"]],
+ ["微信有 99+ 未读消息？",["不点，眼不见为净","全部点开，嘴上说好烦","只看置顶，其余随缘","看到红点消失就很满足"]],
+ ["工资（零花钱）到账了，你会？",["看一眼，然后不敢细算","嘴上说月光，其实偷偷存了","深沉思考要不要换个活法","立刻点奶茶，快乐加倍"]],
+ ["周五晚上八点，你在？",["手机静默，谁也别找我","说要早睡，结果刷到两点","身体在家，灵魂在上次旅行里","约饭约饭约饭"]],
+ ["有人问你的人生规划？",["微笑，岔开话题","嘴上说没有，其实偷偷列了十条","认真发呆三秒，然后放弃","先把今晚吃什么想好"]],
+ ["看到别人晒成就，你会？",["划走，假装没看见","点赞，然后默默焦虑","点赞，心想关我什么事","真心祝贺，顺便问哪里能庆祝"]],
+ ["你的口头禅最像哪句？",["“在忙，晚点回”","“我真的不想干了”（然后继续干）","“行，都行”","“开心就好哈哈哈”"]]],
+ types:[
+ {n:"已读不回型",e:"📵",t:"靠静默保命的社恐躺平派",l:["你的聊天记录里，一半是“我晚点回”。","你不是不在乎，只是电量要留给真正重要的事。","手机静默是你最大的安全感来源。","约你出门的人，要提前三天预约。"],d:"你不是不回，是回了三遍又删掉，最后决定“明天再说”。",m:"朋友圈三天可见 · 签名“勿扰” · 头像是一朵云",x:"快乐废柴型：人家秒回，你们的聊天节奏差了半个世纪。",k:"独处 · 拖延回复 · 电量保护",p:"每天固定一个回消息的时间，比一直拖轻松。"},
+ {n:"嘴上摆烂型",e:"🙃",t:"说着不想干、比谁都卷的双面人",l:["你每天说三遍“不想干了”，但从没真正停过。","你的摆烂是给别人看的，进度条已经偷偷跑完。","你对自己的要求，比嘴上说的高得多。","你需要的不是再努力，是心安理得地休息。"],d:"你把“我不干了”挂在嘴边，眼睛却一直盯着进度条。",m:"凌晨两点发“睡了”，三点还在回消息",x:"精神离职型：你卷到飞起，对方准点下班还不心虚。",k:"口是心非 · 隐形努力 · 自我催促",p:"今晚假装自己已经下班，真的下班。"},
+ {n:"精神离职型",e:"🚪",t:"人在工位，魂已下班",l:["你的身体在开会，灵魂在想晚饭。","你不争不抢，“行，都行”是你的护身符。","你其实很清醒，只是暂时找不到值得认真的事。","一旦遇到真心喜欢的事，你会突然满血复活。"],d:"你人在会议室，灵魂已经在回家路上点外卖了。",m:"只发风景和食物，从不发工作，评论区永远“哈哈”",x:"嘴上摆烂型：你们对“努力”的定义完全不在一个频道。",k:"佛系 · 清醒 · 等待热爱",p:"花 15 分钟试一件从没做过的小事，说不定就是热爱。"},
+ {n:"快乐废柴型",e:"🍉",t:"没有目标但很快乐的小太阳",l:["你的快乐来源于一杯奶茶和一个好心情。","你不喜欢比较，别人的成就你只负责鼓掌。","身边的人很喜欢你，因为你让气氛变轻松。","偶尔也要想想明天，但不用想太久。"],d:"你的人生规划是“今晚吃什么”，而且你真的很开心。",m:"九宫格全是吃的，配文“今天也是好日子”",x:"已读不回型：你发十条表情包，对方回一个“嗯”。",k:"乐观 · 松弛 · 气氛组",p:"给自己设一个小目标，完成了就奖励一杯奶茶。"}]}
 ];
-var COL=[[["#a8e6cf","#6fb98f"],["#ffd59e","#f39c4a"],["#c7b8ff","#8e6df0"],["#7f8cff","#3a2f8f"]],[["#ffc9a8","#e8734a"],["#fff3a3","#f5b800"],["#a8dcff","#3b8de0"],["#c9f0c0","#5fb36a"]],[["#ffd29e","#f08a2c"],["#ffc2a0","#e8734a"],["#ffd0e4","#ee82ac"],["#bfe6c8","#4fae7a"]]];
+var COL=[[["#a8e6cf","#6fb98f"],["#ffd59e","#f39c4a"],["#c7b8ff","#8e6df0"],["#7f8cff","#3a2f8f"]],[["#ffc9a8","#e8734a"],["#fff3a3","#f5b800"],["#a8dcff","#3b8de0"],["#c9f0c0","#5fb36a"]],[["#ffd29e","#f08a2c"],["#ffc2a0","#e8734a"],["#ffd0e4","#ee82ac"],["#bfe6c8","#4fae7a"]],[["#9aa5b8","#5b6478"],["#ffb3c1","#e0566f"],["#b7a6ff","#6a4fd6"],["#ffe08a","#f0a020"]]];
 function art(e,c){return '<svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:16px;display:block"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+c[0]+'"/><stop offset="1" stop-color="'+c[1]+'"/></linearGradient></defs><rect width="300" height="160" fill="url(#g)"/><circle cx="40" cy="130" r="50" fill="#fff" opacity=".18"/><circle cx="270" cy="30" r="42" fill="#fff" opacity=".18"/><circle cx="150" cy="80" r="58" fill="#fff" opacity=".3"/><text x="150" y="100" font-size="72" text-anchor="middle">'+e+'</text><text x="40" y="40" font-size="18" fill="#fff" opacity=".9">✦</text><text x="250" y="140" font-size="14" fill="#fff" opacity=".9">✦</text><text x="235" y="95" font-size="12" fill="#fff" opacity=".8">✦</text></svg>'}
 function $(i){return document.getElementById(i)}
 var cur=0,idx=0,ans=[];
-function show(id){["home","quiz","res"].forEach(function(x){$(x).classList.toggle("hide",x!==id)});window.scrollTo(0,0)}
-function start(t){cur=t;idx=0;ans=[];show("quiz");ask()}
+function show(id){["home","draw","quiz","res"].forEach(function(x){$(x).classList.toggle("hide",x!==id)});window.scrollTo(0,0)}
+var LN=[["薄荷绿","杏橙","薰衣紫","夜空蓝"],["珊瑚橘","柠檬黄","天空蓝","草木绿"],["太阳橙","狐狸红","樱花粉","竹叶绿"],["雾霾灰","草莓红","夜光紫","西瓜黄"]];
+var SG=["今天适合认识真实的自己","好运藏在你的第一直觉里","放轻松，答案没有对错","你会测出一个惊喜的结果","诚实作答，今日最灵","抽到这张的人，今天会被夸","今天会有小惊喜出现","你的好运值已满格✨","遇到的第一个人会对你笑"];var PZ=SG.slice();
+function art(e,c){var id="g"+(Math.random()*1e5|0),st="",i;for(i=0;i<24;i++){st+='<circle cx="'+(Math.random()*300|0)+'" cy="'+(Math.random()*160|0)+'" r="'+(Math.random()*1.4+.3).toFixed(1)+'" fill="#fff" opacity="'+(Math.random()*.7+.3).toFixed(2)+'"/>'}
+return '<svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:16px;display:block"><defs><radialGradient id="'+id+'" cx=".5" cy=".55" r=".85"><stop offset="0" stop-color="'+c[1]+'"/><stop offset=".5" stop-color="#2a1a5e"/><stop offset="1" stop-color="#0d0a24"/></radialGradient><radialGradient id="'+id+'a"><stop offset="0" stop-color="'+c[0]+'" stop-opacity=".95"/><stop offset="1" stop-color="'+c[0]+'" stop-opacity="0"/></radialGradient></defs><rect width="300" height="160" fill="url(#'+id+')"/>'+st+'<circle cx="150" cy="82" r="72" fill="url(#'+id+'a)"/><circle cx="150" cy="82" r="54" fill="none" stroke="#ffe9a8" stroke-width="1" opacity=".75" stroke-dasharray="3 5"/><circle cx="150" cy="82" r="66" fill="none" stroke="#fff" stroke-width=".6" opacity=".45"/><path d="M150 8l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#ffe9a8"/><text x="34" y="40" font-size="16" fill="#ffe9a8">✦</text><text x="248" y="136" font-size="14" fill="#ffe9a8">✦</text><text x="256" y="44" font-size="22">🌙</text><text x="150" y="102" font-size="68" text-anchor="middle">'+e+'</text></svg>'}
+function start(t){cur=t;begin();return;$("dsg").textContent="";$("dgo").classList.add("hide");document.querySelectorAll(".dc").forEach(function(c){c.classList.remove("fl");c.textContent="🔮";c.disabled=false});PZ=SG.slice().sort(function(){return Math.random()-.5})}
+function begin(){idx=0;ans=[];show("quiz");ask()}
+document.querySelectorAll(".dc").forEach(function(c){c.onclick=function(){document.querySelectorAll(".dc").forEach(function(x){x.disabled=true});c.classList.add("fl");c.textContent="🌟";$("dsg").textContent="「"+PZ[Array.prototype.indexOf.call(document.querySelectorAll(".dc"),c)]+"」";$("dgo").classList.remove("hide")}});
+$("dgo").onclick=begin;
 function ask(){
   var q=TESTS[cur].qs[idx];
   $("pg").textContent="第 "+(idx+1)+" / "+TESTS[cur].qs.length+" 题";
   $("bar").style.width=(idx/TESTS[cur].qs.length*100)+"%";
-  $("q").textContent=q[0];
+  $("q").textContent=q[0];$("q").classList.remove("pop");void $("q").offsetWidth;$("q").classList.add("pop");
   $("opts").innerHTML="";
   q[1].forEach(function(o,i){
-    var b=document.createElement("button");b.className="opt";b.textContent=o;
-    b.onclick=function(){ans.push(i);idx++;if(idx<TESTS[cur].qs.length)ask();else finish()};
+    var b=document.createElement("button");b.className="opt pop";b.style.animationDelay=(i*70)+"ms";b.textContent=o;
+    b.onclick=function(){if(lock)return;lock=1;b.classList.add("sel");try{navigator.vibrate&&navigator.vibrate(15)}catch(e){}$("pg").textContent=CH[Math.random()*CH.length|0];setTimeout(function(){lock=0;ans.push(i);idx++;if(idx<TESTS[cur].qs.length)ask();else finish()},320)};
     $("opts").appendChild(b);
   });
 }
@@ -152,12 +178,20 @@ function finish(){
   $("em").textContent=r.e;$("art").innerHTML=art(r.e,COL[cur][best]);$("cap").textContent="我是“"+r.n+"”，"+r.t+"。你是哪一种？";$("nm").textContent=r.n;$("tg").textContent="“"+r.t+"”";
   $("ls").innerHTML=r.l.map(function(x){return"<li>"+x+"</li>"}).join("");
   $("kw").textContent=r.k;$("tp").textContent="小建议："+r.p;
+  var n=ans.length,RR=m>=6?["SSR","全网仅约 3% 的人是这一型"]:m==5?["SR","约 8% 的人是这一型"]:m==4?["R","约 18% 的人是这一型"]:["N","约 30% 的人是这一型"];
+  $("rar").innerHTML="稀有度 <b>"+RR[0]+"</b> · "+RR[1];
+  $("bars").innerHTML=TESTS[cur].types.map(function(t,i){var p=Math.round(s[i]/n*100);return '<div class="brw"><span>'+t.e+t.n+'</span><i><u style="width:'+p+'%"></u></i><em>'+p+'%</em></div>'}).join("");
+  var sm=0;ans.forEach(function(a,i){sm+=(a+1)*(i+3)});
+  $("lk").innerHTML='<span class="sw" style="background:'+COL[cur][best][1]+'"></span>幸运色：'+LN[cur][best]+' · 幸运数字：'+(sm%9+1);
+  var ex="";if(r.d)ex+='<div class="exr"><b>🗣 毒舌点评</b>'+r.d+'</div>';if(r.m)ex+='<div class="exr"><b>📱 朋友圈人设</b>'+r.m+'</div>';if(r.x)ex+='<div class="exr"><b>💔 最不合的类型</b>'+r.x+'</div>';var QT3=["消息我看到了，等我心情好了，明年一定回。","我真的不干了——明年再说，今年还有两个项目。","明年我一定认真上班。（今年也是这么说的）","明年的目标：把奶茶从中杯升级成大杯。"],QS=["今年没做完的事，明年也会很从容地没做完。","我宣布，明年开始早睡。（然后没有）","今天的烦恼，明年已经忘了是什么。","明年的你，会感谢今天继续躺着的你。"];var qq=cur==3?QT3[best]:QS[Math.random()*QS.length|0];ex+='<div class="qt">“'+qq+'”<small>—— 2027 年的你，在某个下午说</small></div>';$("ex").innerHTML=ex;
   $("br").textContent=BRAND;
   show("res");
 }
 document.querySelectorAll(".tile").forEach(function(b){b.onclick=function(){start(+b.getAttribute("data-t"))}});
-$("re").onclick=function(){start(cur)};
+$("re").onclick=function(){begin()};
 $("hm").onclick=function(){show("home")};
+var lock=0,CH=["有点东西","懂了懂了","这题很诚实","直觉最准","被你拿捏了","下一题别怂"];
+(function(){var h=$("home"),ts=document.querySelectorAll(".tile"),d=document.createElement("details");d.innerHTML="<summary>更多测试 ▾</summary>";[0,1,2].forEach(function(i){d.appendChild(ts[i])});ts[3].classList.add("hero");ts[3].insertAdjacentHTML("beforeend",'<span class="cta">👉 点我开测，10 秒出结果</span>');var sb=h.querySelector(".sub");sb.after(ts[3]);ts[3].after(d)})();
 $("shr").onclick=function(){
   var u=location.href;
   function t(m){$("ts").textContent=m;setTimeout(function(){$("ts").textContent=""},2200)}
