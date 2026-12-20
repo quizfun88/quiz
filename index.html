@@ -41,6 +41,7 @@ h1{font-size:24px;margin:6px 0 4px;text-align:center}
 .toast{font-size:13px;color:var(--sub);text-align:center;height:18px;margin-top:8px}
 .hide{display:none}.qt{font-style:italic;text-align:center;margin:14px 0 4px;font-size:15px;line-height:1.6;color:var(--accent)}.qt small{display:block;font-style:normal;font-size:12px;color:var(--sub);margin-top:4px}@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}@keyframes pls{50%{transform:scale(1.025)}}.pop{animation:pop .35s both}.opt{transition:transform .15s}.opt.sel{background:var(--accent);color:#fff;border-color:var(--accent);transform:scale(1.03)}.tile.hero{background:linear-gradient(135deg,#2a1a5e,#8a2fa5);color:#fff;border:none;box-shadow:0 8px 24px rgba(138,47,165,.4);animation:pls 2.4s infinite;padding:22px 18px}.tile.hero b{font-size:23px}.tile.hero span{color:#f3e8ff}.tile.hero .tag{background:rgba(255,255,255,.2);color:#fff}.cta{display:block;margin-top:12px;font-size:16px;font-weight:700;color:#ffe9a8!important}details summary::-webkit-details-marker{display:none}details summary{list-style:none;cursor:pointer;text-align:center;color:var(--sub);font-size:14px;margin:6px 0 14px}.exr{text-align:left;font-size:14px;line-height:1.6;background:var(--soft);border-radius:12px;padding:10px 12px;margin:8px 0}.exr b{display:block;color:var(--accent);margin-bottom:2px}.dcs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.dc{height:88px;font-size:34px;border-radius:16px;border:1.5px solid #c9a7ff;background:radial-gradient(circle at 50% 30%,#4b2a96,#14102e);box-shadow:0 0 14px rgba(167,139,250,.45);cursor:pointer;transition:transform .5s}.dc.fl{transform:rotateY(360deg) scale(1.06);background:var(--accent)}.dsg{text-align:center;font-size:17px;font-weight:700;color:var(--accent);min-height:48px;padding:0 8px}.rar{display:inline-block;font-size:14px;background:var(--soft);border-radius:99px;padding:4px 14px;margin-bottom:10px}.rar b{color:var(--accent)}.brw{display:flex;align-items:center;gap:8px;font-size:13px;margin:6px 0}.brw span{width:96px;text-align:left}.brw i{flex:1;height:8px;background:var(--line);border-radius:9px;overflow:hidden}.brw u{display:block;height:100%;background:var(--accent)}.brw em{width:38px;font-style:normal;color:var(--sub)}.lk{font-size:14px;margin:10px 0}.sw{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:-2px}
 .art{margin-bottom:12px}.cap{font-size:13px;color:var(--sub);margin-top:10px;line-height:1.6}.ban{margin-bottom:16px}.steps{display:flex;gap:8px;margin:6px 0 10px}.steps div{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center;font-size:12px;color:var(--sub)}.steps b{display:block;font-size:22px;margin-bottom:2px}
+.qh{font-size:20px;font-weight:800;text-align:center;line-height:1.4;margin:4px 0 16px;background:linear-gradient(135deg,#2a1a5e,#8a2fa5);color:#fff;border-radius:16px;padding:16px 12px;box-shadow:0 8px 22px rgba(138,47,165,.35)}.qh small{display:block;font-size:12px;font-weight:400;color:#f3e8ff;margin-top:4px}#quiz{min-height:80vh}.qf{margin-top:26px;text-align:center}.qf1{font-size:15px;font-weight:700;color:var(--accent);background:var(--soft);border-radius:14px;padding:12px}.qf2{font-size:15px;font-weight:700;color:var(--text);margin-top:12px}.qf3{font-size:26px;letter-spacing:6px;margin-top:14px;opacity:.85}
 </style>
 </head>
 <body>
@@ -61,10 +62,12 @@ h1{font-size:24px;margin:6px 0 4px;text-align:center}
 <div id="draw" class="hide"><h1>🔮 抽一个开场好运</h1><p class="sub">9 个里随便点一个，翻出今天的好运签</p><div class="dcs"><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button><button class="dc">🔮</button></div><div class="dsg" id="dsg"></div><div class="act"><button class="btn p hide" id="dgo">开始测试</button></div></div>
 
 <div id="quiz" class="hide">
+<div class="qh" id="qh"></div>
 <div class="pg" id="pg"></div>
 <div class="bar"><i id="bar"></i></div>
 <p class="q" id="q"></p>
 <div id="opts"></div>
+<div class="qf"><div class="qf1">⚡ 别想太久，选第一反应</div><div class="qf2">测完把结果发评论区 👇</div><div class="qf3">🐱🐶🦉🦥</div></div>
 </div>
 
 <div id="res" class="hide">
@@ -160,6 +163,7 @@ document.querySelectorAll(".dc").forEach(function(c){c.onclick=function(){docume
 $("dgo").onclick=begin;
 function ask(){
   var q=TESTS[cur].qs[idx];
+  $("qh").innerHTML=TESTS[cur].name+"<small>30 秒出结果 · 凭第一直觉选</small>";
   $("pg").textContent="第 "+(idx+1)+" / "+TESTS[cur].qs.length+" 题";
   $("bar").style.width=(idx/TESTS[cur].qs.length*100)+"%";
   $("q").textContent=q[0];$("q").classList.remove("pop");void $("q").offsetWidth;$("q").classList.add("pop");
